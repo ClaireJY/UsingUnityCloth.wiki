@@ -1,15 +1,17 @@
 
 
 ### 添加方法
-使用AddComponnet添加cloth组件（在运行时刻加，会由于重力掉落）
+使用AddComponnet添加cloth组件（在运行时刻加，会由于重力掉落）\
 ![UNITYPIC](https://github.com/ClaireJY/UsingUnityCloth/blob/master/UnityClothComp.png)
 
-### 固定cloth的方式有两种
+### 设置相关效果
 
-1. 动过Edit Constraints控制
-![UNITYPIC](https://github.com/ClaireJY/UsingUnityCloth/blob/master/Constraints.png)
+1. 动过Edit Constraints控制，值越大的地方摆动越明显\
+![UNITYPIC](https://github.com/ClaireJY/UsingUnityCloth/blob/master/Constraints.png)\
 值小的地方，定点的位置越是固定，也就是不会收物理影响
+
 2. 添加碰撞体
+主要目的是防止穿插，可以在关键的骨骼上添加碰撞，然后关联到cloth上面
 
 ### 效率问题
 

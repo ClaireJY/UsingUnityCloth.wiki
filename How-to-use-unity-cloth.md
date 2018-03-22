@@ -18,4 +18,4 @@
 尝试通过控制定点数来降低CPU计算量，但是优化效率并不明显
 
 
-
+这是一个很详细的讲cloth的链接 https://www.polygon-treehouse.com/blog/2017/8/4/howtoponcho

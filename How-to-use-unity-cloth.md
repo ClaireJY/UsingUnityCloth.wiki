@@ -4,7 +4,7 @@ Welcome to the UsingUnityCloth wiki!
 
 ### 添加方法
 ##### 使用AddComponnet添加cloth组件（在运行时刻加，会由于重力掉落）
-![UNITYPIC](/UnityClothpic.jpg)
+![UNITYPIC](/UnityClothComp.png)
 ##固定cloth的方式有两种
 1. 动过Edit Constraints控制
 2. 添加碰撞体
